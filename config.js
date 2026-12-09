@@ -12,7 +12,7 @@
 
 window.CALENDAR_CONFIG = {
   title: "Calendrier de l'Avent",
-  subtitle: "Un nouveau dessin chaque jour — clique pour le découvrir",
+  subtitle: "Entrez, entrez... Bienvenue dans le Pailletinator !",
   startDate: "2026-12-10", // 15 jours → du 10 au 24 décembre
 
   days: [
