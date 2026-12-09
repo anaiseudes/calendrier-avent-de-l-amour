@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Calendrier de l'Avent</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cherry+Swash:wght@700&family=Fredoka:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1 id="title"></h1>
+      <p id="subtitle"></p>
+    </header>
+
+    <section id="grid" class="grid" aria-label="Calendrier"></section>
+  </main>
+
+  <dialog id="modal" aria-labelledby="modal-title">
+    <article>
+      <button class="close" id="close" aria-label="Fermer">×</button>
+      <p class="kicker" id="modal-kicker"></p>
+      <h2 id="modal-title"></h2>
+      <div class="gallery" id="modal-gallery"></div>
+      <div class="text" id="modal-text"></div>
+    </article>
+  </dialog>
+
+  <script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
