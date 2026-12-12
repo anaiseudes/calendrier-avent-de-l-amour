@@ -33,9 +33,8 @@ window.CALENDAR_CONFIG = {
     },
     {
       drawing: "images/dessins/lune.png",
-      title: "Jour 4",
-      text: "<p>Texte du jour 4.</p>",
-      images: []
+      title: "Venu d'au-delà d'Erna 🌙",
+      popup: "popups/day_4.md"
     },
     {
       drawing: "images/dessins/fleur.png",
