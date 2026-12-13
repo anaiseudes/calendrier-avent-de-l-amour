@@ -38,9 +38,8 @@ window.CALENDAR_CONFIG = {
     },
     {
       drawing: "images/dessins/fleur.png",
-      title: "Jour 5",
-      text: "<p>Texte du jour 5.</p>",
-      images: []
+      title: "Sur grand écran 🎬",
+      popup: "popups/day_5.md"
     },
     {
       drawing: "images/dessins/potion.png",
