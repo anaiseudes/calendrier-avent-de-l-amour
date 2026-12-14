@@ -324,3 +324,27 @@ dialog h2 {
   font-size: 0.85em;
   white-space: nowrap;
 }
+
+/* Photo « spoiler » : cachée tant qu'on n'a pas cliqué */
+.text .spoiler { margin: 1.2em 0 0; }
+.text .spoiler summary {
+  display: block;
+  padding: 14px 18px;
+  border-radius: 18px;
+  background: var(--lavender);
+  color: var(--ink);
+  font-weight: 600;
+  text-align: center;
+  cursor: pointer;
+  list-style: none;
+  transition: background 0.2s ease;
+}
+.text .spoiler summary::-webkit-details-marker { display: none; }
+.text .spoiler summary:hover { background: var(--rose); }
+.text .spoiler[open] summary { display: none; }
+.text .spoiler img {
+  display: block;
+  width: 100%;
+  border-radius: 18px;
+  box-shadow: 0 6px 16px rgba(61, 51, 90, 0.18);
+}

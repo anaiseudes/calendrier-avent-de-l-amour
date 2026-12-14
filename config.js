@@ -43,9 +43,8 @@ window.CALENDAR_CONFIG = {
     },
     {
       drawing: "images/dessins/potion.png",
-      title: "Jour 6",
-      text: "<p>Texte du jour 6.</p>",
-      images: []
+      title: "Il était une fois un manteau 🧵",
+      popup: "popups/day_6.md"
     },
     {
       drawing: "images/dessins/papillon.png",
