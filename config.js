@@ -48,9 +48,8 @@ window.CALENDAR_CONFIG = {
     },
     {
       drawing: "images/dessins/papillon.png",
-      title: "Jour 7",
-      text: "<p>Texte du jour 7.</p>",
-      images: []
+      title: "Un gros bisou baveux",
+      popup: "popups/day_7.md"
     },
     {
       drawing: "images/dessins/cristaux.png",

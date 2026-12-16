@@ -348,3 +348,6 @@ dialog h2 {
   border-radius: 18px;
   box-shadow: 0 6px 16px rgba(61, 51, 90, 0.18);
 }
+
+/* Note de bas de texte (astérisque) */
+.text small { display: block; margin: 0 0 0.9em; font-size: 0.85rem; opacity: 0.75; }
