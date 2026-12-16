@@ -53,9 +53,8 @@ window.CALENDAR_CONFIG = {
     },
     {
       drawing: "images/dessins/cristaux.png",
-      title: "Jour 8",
-      text: "<p>Texte du jour 8.</p>",
-      images: []
+      title: "Papilles, rassemblement !",
+      popup: "popups/day_8.md"
     },
     {
       drawing: "images/dessins/grenouille.png",
