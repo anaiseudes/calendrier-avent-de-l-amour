@@ -351,3 +351,19 @@ dialog h2 {
 
 /* Note de bas de texte (astérisque) */
 .text small { display: block; margin: 0 0 0.9em; font-size: 0.85rem; opacity: 0.75; }
+
+/* Rangée d'images de tailles différentes : centrées, plafonnées à 300 px de large, qui passent à la ligne sur mobile */
+.text .photo-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin: 1.2em 0;
+}
+.text .photo-row img {
+  max-width: min(100%, 300px);
+  height: auto;
+  border-radius: 18px;
+  box-shadow: 0 6px 16px rgba(61, 51, 90, 0.18);
+}

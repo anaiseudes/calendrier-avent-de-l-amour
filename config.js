@@ -1,6 +1,7 @@
 /* ============================================================
    CONFIGURATION DU CALENDRIER — c'est le seul fichier à éditer
    ------------------------------------------------------------
+   - goatcounter : code du site GoatCounter pour compter les clics en production
    - startDate : jour 1 (format AAAA-MM-JJ). Un nouveau dessin
      se débloque chaque jour à minuit (heure locale du visiteur).
    - drawing   : image de la case (dans images/dessins/)
@@ -15,35 +16,39 @@ window.CALENDAR_CONFIG = {
   subtitle: "Entrez, entrez... Bienvenue dans le Pailletinator !",
   startDate: "2026-12-10", // 15 jours → du 10 au 24 décembre
 
+  // Statistiques de clics (GoatCounter) : renseigne ici le "code" de ton site GoatCounter
+  // (ex. "calendrier" pour https://calendrier.goatcounter.com). Vide = aucun suivi.
+  goatcounter: "",
+
   days: [
     {
       drawing: "images/dessins/etoile.png",
-      title: "Le Pailletinator ✨",
+      title: "Le Pailletinator",
       popup: "popups/day_1.md"
     },
     {
       drawing: "images/dessins/champignon.png",
-      title: "Le puzzle volé 🧩",
+      title: "Le puzzle volé",
       popup: "popups/day_2.md"
     },
     {
       drawing: "images/dessins/chat.png",
-      title: "Au menu des oreilles 🎶",
+      title: "Au menu des oreilles",
       popup: "popups/day_3.md"
     },
     {
       drawing: "images/dessins/lune.png",
-      title: "Venu d'au-delà d'Erna 🌙",
+      title: "Venu d'au-delà d'Erna",
       popup: "popups/day_4.md"
     },
     {
       drawing: "images/dessins/fleur.png",
-      title: "Sur grand écran 🎬",
+      title: "Sur grand écran",
       popup: "popups/day_5.md"
     },
     {
       drawing: "images/dessins/potion.png",
-      title: "Il était une fois un manteau 🧵",
+      title: "Il était une fois un manteau",
       popup: "popups/day_6.md"
     },
     {
@@ -58,9 +63,8 @@ window.CALENDAR_CONFIG = {
     },
     {
       drawing: "images/dessins/grenouille.png",
-      title: "Jour 9",
-      text: "<p>Texte du jour 9.</p>",
-      images: []
+      title: "Devinez lequel",
+      popup: "popups/day_9.md"
     },
     {
       drawing: "images/dessins/livre.png",

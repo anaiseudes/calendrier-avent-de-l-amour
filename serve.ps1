@@ -13,7 +13,7 @@ param(
 $mime = @{
   ".html" = "text/html; charset=utf-8"; ".css" = "text/css; charset=utf-8"
   ".js" = "text/javascript; charset=utf-8"; ".md" = "text/markdown; charset=utf-8"
-  ".png" = "image/png"; ".jpg" = "image/jpeg"; ".svg" = "image/svg+xml"
+  ".png" = "image/png"; ".jpg" = "image/jpeg"; ".webp" = "image/webp"; ".svg" = "image/svg+xml"
 }
 
 $listener = [System.Net.HttpListener]::new()

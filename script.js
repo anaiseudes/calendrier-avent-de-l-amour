@@ -131,9 +131,32 @@
     }
   }
 
+  /* ---------- Statistiques de clics (GoatCounter) ---------- */
+  // Actif seulement en production : pas en local, ni avec ?today= / ?unlock= (tests)
+  const isProd = !["localhost", "127.0.0.1", ""].includes(location.hostname);
+  const isTest = params.has("today") || params.has("unlock");
+  if (cfg.goatcounter && isProd && !isTest) {
+    const s = document.createElement("script");
+    s.async = true;
+    s.src = "https://gc.zgo.at/count.js";
+    s.dataset.goatcounter = `https://${cfg.goatcounter}.goatcounter.com/count`;
+    document.head.append(s);
+  }
+  const trackOpen = (n) => {
+    if (!cfg.goatcounter || !isProd || isTest) return;
+    try {
+      window.goatcounter?.count?.({
+        path: `jour-${String(n).padStart(2, "0")}`,
+        title: `Jour ${n} ouvert`,
+        event: true
+      });
+    } catch {}
+  };
+
   function openModal(n, tile) {
     const day = cfg.days[n - 1];
     const id = ++loadId;
+    trackOpen(n);
 
     mKicker.textContent = `Jour ${n} · ${fmt(dateOf(n))}`;
     mTitle.textContent = day.title || `Jour ${n}`;
