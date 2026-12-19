@@ -367,3 +367,16 @@ dialog h2 {
   border-radius: 18px;
   box-shadow: 0 6px 16px rgba(61, 51, 90, 0.18);
 }
+
+/* Images collées verticalement, sans espace (mosaïque continue) */
+.text .photo-stack {
+  margin: 1.2em 0;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 6px 16px rgba(61, 51, 90, 0.18);
+}
+.text .photo-stack img {
+  display: block;
+  width: 100%;
+  border-radius: 0;
+}
