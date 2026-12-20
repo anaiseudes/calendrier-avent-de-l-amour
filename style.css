@@ -380,3 +380,6 @@ dialog h2 {
   width: 100%;
   border-radius: 0;
 }
+
+/* Grille de photos sur 3 colonnes (variante de .photo-grid) */
+.text .photo-grid.cols-3 { grid-template-columns: repeat(3, 1fr); }

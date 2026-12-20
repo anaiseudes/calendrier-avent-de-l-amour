@@ -73,9 +73,8 @@ window.CALENDAR_CONFIG = {
     },
     {
       drawing: "images/dessins/lavande.png",
-      title: "Jour 11",
-      text: "<p>Texte du jour 11.</p>",
-      images: []
+      title: "On portait les masques nous",
+      popup: "popups/day_11.md"
     },
     {
       drawing: "images/dessins/goute_eau.png",
