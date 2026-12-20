@@ -114,6 +114,17 @@
   const mGallery = document.getElementById("modal-gallery");
   const mText = document.getElementById("modal-text");
 
+  // Image « spoiler » en Markdown : ![spoiler: légende](image.jpg) → cachée jusqu'au clic
+  marked.use({
+    renderer: {
+      image(href, title, text) {
+        if (!text.startsWith("spoiler:")) return false;
+        const alt = text.slice("spoiler:".length).trim().replaceAll('"', "&quot;");
+        return `<details class="spoiler"><summary>Cliquer pour révéler la photo</summary><img src="${href}" alt="${alt}" loading="lazy"></details>`;
+      }
+    }
+  });
+
   // Popup en Markdown : chargée à l'ouverture (le plus récent clic gagne)
   let loadId = 0;
   async function loadPopup(day, id) {

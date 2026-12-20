@@ -78,9 +78,8 @@ window.CALENDAR_CONFIG = {
     },
     {
       drawing: "images/dessins/goute_eau.png",
-      title: "Jour 12",
-      text: "<p>Texte du jour 12.</p>",
-      images: []
+      title: "Une petite anecdote",
+      popup: "popups/day_12.md"
     },
     {
       drawing: "images/dessins/feuille.png",

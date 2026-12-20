@@ -22,7 +22,4 @@ Je récupère mes clés, tant pis pour le trou. Le bruit de verrous dans ma serr
 
 > On raconte que ce trou est toujours resté ouvert depuis ce fâcheux incident, et que de malheureux objets se perdent régulièrement s'ils ont le malheur de visiter la poche droite...
 
-<details class="spoiler">
-  <summary>Cliquer pour révéler la photo</summary>
-  <img src="images/popups/day_6/trou_manteau.jpg" alt="Le trou dans la poche du manteau, vu de l'intérieur" loading="lazy">
-</details>
+![spoiler: Le trou dans la poche du manteau, vu de l'intérieur](images/popups/day_6/trou_manteau.jpg)
