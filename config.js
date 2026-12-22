@@ -88,9 +88,9 @@ window.CALENDAR_CONFIG = {
     },
     {
       drawing: "images/dessins/soleil.png",
-      title: "Jour 14",
-      text: "<p>Texte du jour 14.</p>",
-      images: []
+      title: "Voeux d'amitié à mes chers confrères",
+      popup: "popups/day_14.md",
+      theme: "letter"
     },
     {
       drawing: "images/dessins/coeur.png",

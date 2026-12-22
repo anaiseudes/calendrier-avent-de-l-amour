@@ -171,6 +171,7 @@
 
     mKicker.textContent = `Jour ${n} · ${fmt(dateOf(n))}`;
     mTitle.textContent = day.title || `Jour ${n}`;
+    modal.classList.toggle("letter", day.theme === "letter");
     if (day.popup) loadPopup(day, id);
     else mText.innerHTML = day.text || "";
 
