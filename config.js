@@ -94,9 +94,8 @@ window.CALENDAR_CONFIG = {
     },
     {
       drawing: "images/dessins/coeur.png",
-      title: "Jour 15 — Joyeux Noël !",
-      text: "<p>Le dernier jour. Un grand message final ici 🎄</p>",
-      images: []
+      title: "En construction",
+      popup: "popups/day_15.md"
     }
   ]
 };
