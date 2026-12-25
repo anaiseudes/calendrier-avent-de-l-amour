@@ -125,6 +125,21 @@
     }
   });
 
+  // Cases à cocher d'une popup (<input type="checkbox" data-persist="id">) : l'état est gardé dans ce navigateur (localStorage)
+  function persistCheckboxes() {
+    const CK = "avent-checkboxes";
+    let saved = {};
+    try { saved = JSON.parse(localStorage.getItem(CK) || "{}"); } catch {}
+    mText.querySelectorAll('input[type="checkbox"][data-persist]').forEach((cb) => {
+      const k = cb.dataset.persist;
+      if (k in saved) cb.checked = !!saved[k];
+      cb.addEventListener("change", () => {
+        saved[k] = cb.checked;
+        try { localStorage.setItem(CK, JSON.stringify(saved)); } catch {}
+      });
+    });
+  }
+
   // Popup en Markdown : chargée à l'ouverture (le plus récent clic gagne)
   let loadId = 0;
   async function loadPopup(day, id) {
@@ -132,8 +147,8 @@
     try {
       const res = await fetch(day.popup);
       if (!res.ok) throw new Error(res.status);
-      const html = marked.parse(await res.text());
-      if (id === loadId) mText.innerHTML = html;
+      const html = marked.parse(await res.text()).replace(/<img(?![^>]*loading=)/g, '<img loading="lazy"');
+      if (id === loadId) { mText.innerHTML = html; persistCheckboxes(); }
     } catch (e) {
       if (id !== loadId) return;
       mText.innerHTML = location.protocol === "file:"
